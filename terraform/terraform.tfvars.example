@@ -1,0 +1,16 @@
+# Terraform variables configuration
+# Copy this file to terraform.tfvars and update with your actual values
+
+# GCP Project ID (required)
+project_id = "your-gcp-project-id"
+
+# GCP Region (optional, defaults to us-central1)
+region = "us-central1"
+
+# Environment name (optional, defaults to prod)
+environment = "prod"
+
+# Database password (required - should be a strong password)
+# This will be stored in Google Secret Manager
+db_password = "your-secure-database-password"
+
